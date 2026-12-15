@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Minh Quân
+- Mã học viên: 2A202603794
+- Lớp: L3 - Track 1
+- Bài đã chọn: C · Trợ lý AI sàng lọc CV và tạo câu hỏi phỏng vấn sơ bộ theo khung năng lực riêng cho phòng nhân sự SME (kế thừa từ Day 23, Day 24 `CS9_Workshop.xlsx` và Day 27)
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Trưởng phòng HR đề xuất và Giám đốc SME ký duyệt từ ngân sách Nhân sự (thay thế một phần lương HR 15 triệu đ/tháng ≈ 6.000 đ/CV thủ công), trả theo gói Hybrid nền 1.800.000 đ/tháng (400 CV) + 5.000 đ/CV vượt (ARPU bình quân 3.300.000 đ/tháng).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có lãi gộp 67,3% ở ARPU 3.300.000 đ/tháng với chi phí mỗi job hoàn thành 1.812 đ/CV (đủ 4 lớp API, retry 8%, hạ tầng, QA 5% và HITL chuyển người 10% = 1.080.405 đ/tháng), cao hơn giá sàn 3× (5.436 đ/CV) và vượt ngưỡng sống còn containment 84,0% (giả định Mức 2 đạt 90,0%, dư +6,0 điểm %).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp HR lúc 8h30 sáng thứ Hai ngay trên Gmail/Google Drive qua Add-on đẩy bảng điểm về Google Sheets bằng kênh Sales-led tinh gọn (ngân sách CAC 26,64 triệu đ gấp 5,3 lần chi phí thật 5 triệu đ/SME), thuyết phục người duyệt mua bằng trích dẫn nguyên văn, lớp che PII trước API không huấn luyện, đồng bộ Drive độc lập và bộ bằng chứng Day 23–27.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Phiên đọc thử độc lập không ngữ cảnh (Stranger Test subagent — cần đưa bạn cùng lớp đọc lại 2 phút trước khi push nếu muốn thay tên thật)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Các ký hiệu nội bộ (`L1`, `L2`, `L3`, `G1`, `G2`, `Mức 1/2`) nghĩa là gì? | Bỏ ký hiệu mã chỉ số nội bộ trên ONE-PAGER, thay bằng ngôn ngữ thường (`ra giá trị ≤ 14 ngày`, `lùi về duyệt 30%`, `ARPU ≥ 2,95 tr`, `biên ≥ 60%`, `tỷ lệ CV tự phân loại xong`). |
+| Giá gói `3.300.000 đ`, giá sàn `3.241.215 đ` (`5.436 đ/CV`) và báo cáo tháng `660 CV / 4.980 đ` ăn khớp thế nào? | Ghi rõ đơn vị tính tiền `theo gói SME/tháng`, sàn `3.241.215 đ/gói 596 CV hoàn thành` và đồng nhất báo cáo tháng thành `662 CV bình quân` (`3,3 tr ÷ 662,5 = 4.981 đ/CV`). |
+| Số `Eval hiện tại: 90,0%` và `CAC thật 5.000.000 đ` lấy từ đâu khi mục 4 vẫn ghi thiếu Eval? | Ghi rõ ngay cạnh hai con số trên ONE-PAGER: `90,0% (giả định mục tiêu bán tự động, chờ đo bộ đề 500 CV)` và `5.000.000 đ (ước tính công demo + 2 ngày cài khung)`. |
